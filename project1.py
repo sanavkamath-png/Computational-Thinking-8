@@ -1,0 +1,6 @@
+print("Heyyyyy!!!!!!! this is chatbox")
+input()
+name = input("whats your name")
+print(f"Hiii {name} what your favorite show right now?")
+input()
+print(f"I hate that show bro!")
