@@ -27,7 +27,7 @@ elif answer1 == "drink":
             print ("you have to go pee")
         elif answer3 == "Chai":
             print ("You enjoy it outside")
-    if answer2 == "Boba":
+    elif answer2 == "Boba":
         answer3 = input ("do you want Milk Tea or Matcha?   ")
         if answer3 == "Matcha":
             print ("you become green")
